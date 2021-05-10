@@ -1,3 +1,3 @@
 Welcome to the ToadToken!
 
-Live Page: 
+https://toadtoken.netlify.app/
